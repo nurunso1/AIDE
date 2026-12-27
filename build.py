@@ -32,13 +32,15 @@ with sync_playwright() as p:
         for n,(k,t,s,src,dt,u) in enumerate(d["items"],1):
             body+=f'<article><span class="k" style="background:{C[k]}">{k}</span><h2><span class="n">{n:02d}</span>{e(t)}</h2><p>{e(s)}</p><p class="s">{e(src)} · {dt} · <a href="{e(u)}" target="_blank" rel="noopener">기사 원문 보기</a></p></article>\n'
         body+='<div class="box"><h2>오늘의 시사점</h2><ol>'+"".join(f"<li>{e(x)}</li>" for x in d["insights"])+"</ol></div>"
+        if d.get("note"): body+=f'<p class="s">{e(d["note"])}</p>'
         prev=f'<a href="{days[i-1]["date"]}.html">이전 뉴스</a>' if i else "<span></span>"
         nxt=f'<a href="{days[i+1]["date"]}.html">다음 뉴스</a>' if i+1<len(days) else "<span></span>"
         body+=f'<nav>{prev}<a href="./">지난 뉴스 목록</a>{nxt}</nav>'
         open(f"{D}.html","w",encoding="utf-8").write(page(f"{T} ({D})",d["lead"],f"{BASE}{D}.html",f"{BASE}og-{D}.png",f'<h1><a href="./">{T}</a></h1><p>{ko(D)} · {top(d)}</p>',body))
         if not os.path.exists(f"og-{D}.png"):
-            pg.set_content(f"""<body style="margin:0;width:1200px;height:630px;background:#1a3553;color:#fff;font-family:'Noto Sans CJK KR';padding:72px 64px;box-sizing:border-box;position:relative"><div style="font-size:30px;color:#b9cbe2">{ko(D)} · {top(d)}</div><div style="font-size:70px;font-weight:900;margin:10px 0 40px">{T}</div>"""+"".join(f'<div style="font-size:35px;font-weight:500;padding:15px 0;border-top:2px solid #46617f;width:620px;white-space:nowrap">{e(x)}</div>' for x in d["og"])+f'<img src="{LOGO}" style="position:absolute;right:24px;top:80px;width:470px">')
+            pg.set_content(f"""<body style="margin:0;width:1200px;height:630px;background:#1a3553;color:#fff;font-family:'Noto Sans CJK KR';padding:72px 64px;box-sizing:border-box;position:relative"><div style="font-size:30px;color:#b9cbe2">{ko(D)} · {top(d)}</div><div style="font-size:70px;font-weight:900;margin:10px 0 40px">{T}</div>"""+"".join(f'<div class="h" style="font-size:35px;font-weight:500;padding:15px 0;border-top:2px solid #46617f;width:620px;white-space:nowrap">{e(x)}</div>' for x in d["og"])+f'<img src="{LOGO}" style="position:absolute;right:24px;top:80px;width:470px">')
             pg.wait_for_timeout(300)
+            pg.evaluate("document.querySelectorAll('.h').forEach(x=>{let f=35;while(x.scrollWidth>x.clientWidth&&f>24)x.style.fontSize=--f+'px'})")
             pg.screenshot(path=f"og-{D}.png")
     b.close()
 L=days[-1]; body='<div class="box"><ul>'+"".join(f'<li><a href="{d["date"]}.html"><b>{ko(d["date"])}</b></a><br>{e(d["lead"])}</li>' for d in reversed(days))+"</ul></div>"

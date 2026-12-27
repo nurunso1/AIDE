@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-15",
+ "lead": "학교 AI의 '활용 원칙'과 '평가 개편'이 핵심 과제로 떠올랐습니다.",
+ "og": [
+  "아일랜드, 학교 AI 가이드 2판 발표",
+  "교원 84% \"학생이 과제에 AI 활용\"",
+  "파키스탄 펀자브, 초1부터 AI 교육"
+ ],
+ "insights": [
+  "학교 단위의 AI 활용 기준을 서둘러 마련해야 합니다.",
+  "과정 중심 평가와 AI 사용 기록 등으로 평가 방식을 바꿀 필요가 있습니다.",
+  "AI 도입을 넓힐 때는 효과 검증과 공급자 계약 조건을 함께 챙겨야 합니다."
+ ],
+ "items": [
+  [
+   "국가정책",
+   "[아일랜드] 학교 AI 가이드 2판 발표",
+   "교사와 학교 리더가 AI를 안전하게 쓰도록 돕는 개정판입니다. EU AI법 등 규제 개요와 '해도 되는 것·안 되는 것' 판단표가 새로 들어갔습니다.",
+   "Department of Education and Youth",
+   "2026-12-10",
+   "https://www.gov.ie/en/department-of-education/press-releases/minister-naughton-publishes-updated-guidance-on-ai-in-schools/"
+  ],
+  [
+   "국가정책",
+   "[미국] 상원의원, 구글 학교 AI 정책에 연방 조사 요청",
+   "학생 개인정보와 경쟁 문제를 이유로 들었습니다. 앞서 50여 개 교육단체는 AI 검색 결과를 끄더라도 기존 검색은 쓸 수 있게 해 달라고 구글에 요구했습니다.",
+   "University Herald",
+   "2026-12-14",
+   "https://www.universityherald.com/articles/80793/20261214/senator-calls-federal-investigation-googles-ai-practices-schools.htm"
+  ],
+  [
+   "정책연구",
+   "[한국교총] 교원 84.1% \"학생이 과제에 AI 활용\"",
+   "교원 등 4,455명을 조사한 결과입니다. 71.6%는 AI 결과물을 수정 없이 낸 사례가 있다고 했고, 학교에 생성형 AI 관리 기준이 있다는 응답은 32.3%에 그쳤습니다.",
+   "SBS",
+   "2026-12-10",
+   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886561"
+  ],
+  [
+   "정책연구",
+   "[미국] AI 교육 실험 44건 재분석, 평균 효과는 '0' 근처",
+   "잘 설계된 실험들의 효과가 크게 엇갈렸고, 연구자의 예비 계산으로는 평균이 0에 가까웠습니다. 기존 연구 상당수가 실제 학습 향상을 측정하지 않았다는 지적도 나왔습니다.",
+   "KRDO",
+   "2026-12-04",
+   "https://krdo.com/stacker-careers-education/2026/12/04/an-audit-finds-serious-flaws-in-research-on-ai-in-education/"
+  ],
+  [
+   "지역정책",
+   "[파키스탄 펀자브] 1~12학년 AI 교육 담은 새 교육과정 승인",
+   "유아~5학년부터 적용하며, 새 교과서는 2027년 4월 학기를 목표로 합니다. 교과서 분량 25% 감축과 AI 실습실 설치도 함께 추진해 왔습니다.",
+   "24 News HD",
+   "2026-12-14",
+   "https://www.24newshd.tv/14-Dec-2026/maryam-nawaz-announces-major-education-reforms-across-punjab"
+  ],
+  [
+   "지역정책",
+   "[미국 델라웨어] 미성년자 AI 챗봇 제한 법안 초안 검토",
+   "사람처럼 행동하거나 조작적으로 참여를 유도하는 챗봇을 미성년자가 쓰지 못하게 하는 내용입니다. 2026년 미국 37개 주에서 챗봇 관련 법안 124건이 발의됐습니다.",
+   "Delaware Public Media",
+   "2026-12-10",
+   "https://www.delawarepublic.org/politics-government/2026-12-10/during-inaugural-meeting-legislative-subcommittee-of-ai-commission-reviews-draft-bill-on-children-ai-chat-bots-use"
+  ],
+  [
+   "지역정책",
+   "[경남] 내년 AI·디지털 선도학교 최대 156곳 지정",
+   "경남교육청이 올해 선도학교 사례 공유회와 내년 사업 설명회를 함께 열고 계획을 밝혔습니다.",
+   "서플",
+   "2026-12-10",
+   "https://supple.kr/news/cmxh4oh3d5uhngl1g1c44q14g"
+  ],
+  [
+   "현장사례",
+   "[미국 켄터키] \"응답 교육구 거의 모두 생성형 AI 사용\"",
+   "탐사보도 결과, 주 정부 관계자들은 학교 AI 규제에 적극적이지 않은 것으로 나타났습니다. 주 차원의 통일된 기준 없이 교육구별로 도입이 퍼지고 있습니다.",
+   "Louisville Public Media",
+   "2026-12-14",
+   "https://www.lpm.org/investigate/2026-12-14/this-week-kycir-examines-ai-use-in-public-schools-statewide"
+  ],
+  [
+   "현장사례",
+   "[교육부·한국과학창의재단] AI·융합교육 성과공유회 개최",
+   "교원과 학생 500여 명 규모로 열렸습니다. 전국 100개 교사연구회가 AI 활용과 윤리 등 수업모델별 성과를 발표했습니다.",
+   "디지털포용뉴스",
+   "2026-12-10",
+   "https://www.dginclusion.com/news/1543"
+  ],
+  [
+   "현장사례",
+   "[천재교과서] 교사 의견 반영해 AI 교육자료 개선",
+   "2027년 AI 교실 도입을 앞두고 대구 지역 교원 100명이 참여한 연수에서 의견을 모았습니다.",
+   "파이낸셜뉴스",
+   "2026-12-14",
+   "https://www.fnnews.com/news/202612140946539088"
+  ]
+ ]
+}

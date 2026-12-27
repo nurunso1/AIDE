@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-19",
+ "lead": "AI를 '막는 장치'와 '잘 쓰는 조건'이 동시에 논의되고 있습니다.",
+ "og": [
+  "수능 'AI 커닝' 탐지 기술 시범 적용",
+  "교사용 AI 도입 학교, 성취도 상승",
+  "인천 진로교육원, AI 플랫폼 전환"
+ ],
+ "insights": [
+  "탐지 기술과 별도로 과정 중심 평가와 AI 사용 명시 규정을 갖춰야 합니다.",
+  "기기 보급보다 교사 연수와 수업 지원에 예산을 우선 배분할 필요가 있습니다.",
+  "승인 AI 도구 목록과 학생 데이터 처리 조건을 교육청 단위로 정비해야 합니다."
+ ],
+ "items": [
+  [
+   "국가정책",
+   "[한국] 수능 'AI 커닝' 탐지 기술, 내년 모의평가 시범 적용",
+   "스마트기기를 탐지·차단하는 기술을 마련해 6월과 8월 모의평가에 시범 적용하고, 9월에 최종 대책을 확정합니다. 2027학년도 수능에서는 부정행위자 475명이 확인됐습니다.",
+   "아주경제",
+   "2026-12-18",
+   "https://www.ajunews.com/view/20261218144957067"
+  ],
+  [
+   "정책연구",
+   "[미국] 교사용 생성형 AI 도입 학교, 중학교 성취도 상승",
+   "36개 주 학교 자료를 분석한 연구로, 연수와 지원이 탄탄한 학교일수록 효과가 컸습니다. 다만 동료심사 전의 상관관계 연구이며, 상반된 결과를 보인 다른 실험도 있습니다.",
+   "Fortune",
+   "2026-12-17",
+   "https://fortune.com/2026/12/17/ai-tools-teachers-test-scores-middle-school-math-study/"
+  ],
+  [
+   "지역정책",
+   "[인천] 사이버진로교육원, AI 플랫폼으로 전환 추진",
+   "2030년 1월 개원이 목표입니다. 메타버스 중심이던 온라인 진로교육 플랫폼을 AI 중심으로 개편합니다.",
+   "로이슈",
+   "2026-12-18",
+   "https://lawissue.co.kr/view.php?ud=202612181110116727d94aa4ada6_12"
+  ],
+  [
+   "지역정책",
+   "[미국 버지니아] 마틴스빌 교육구, 첫 AI 정책 채택",
+   "학생은 사전 승인된 K-12용 AI만 쓸 수 있습니다. 학생에게 영향을 주는 결정을 AI에만 맡기지 못하게 하고 교직원이 최종 감독권을 갖습니다.",
+   "WSET",
+   "2026-12-17",
+   "https://wset.com/newsletter-daily/martinsville-city-public-schools-adopts-first-ai-policy-sets-classroom-guardrails-education-child-safety-artificial-intelligence-december-2026"
+  ],
+  [
+   "현장사례",
+   "[미국] 학부모, 구글 상대로 학생 개인정보 집단소송",
+   "구글이 학교용 서비스로 학생 데이터에 접근해 행동 프로파일링에 활용했다고 주장하며 보상을 요구했습니다. 현재는 원고 측 주장 단계입니다.",
+   "Business Wire",
+   "2026-12-18",
+   "https://www.financialcontent.com/article/bizwire-2026-12-18-hagens-berman-parents-sue-google-alleging-privacy-violations-from-in-school-services-including-gemini-ai"
+  ]
+ ]
+}
